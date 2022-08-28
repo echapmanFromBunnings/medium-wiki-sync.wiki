@@ -1,1 +1,1 @@
-Welcome to the medium-wiki-sync wiki!
+# Welcome to the medium-wiki-sync
